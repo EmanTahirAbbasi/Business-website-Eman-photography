@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse the portfolio of Eman Photography. Wedding, portrait, and commercial photography available for online booking.">
+  <title>Portfolio | Eman Photography</title>
+  
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+  
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+  <!-- Navigation Header -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo" id="header-logo">
+        EMAN<span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link" id="nav-home">Home</a>
+        <a href="about.html" class="nav-link" id="nav-about">About</a>
+        <a href="services.html" class="nav-link" id="nav-services">Services</a>
+        <a href="portfolio.html" class="nav-link active" id="nav-portfolio">Portfolio</a>
+        <a href="contact.html" class="nav-link" id="nav-contact">Contact</a>
+        
+        <div class="nav-actions">
+          <button class="theme-toggle" aria-label="Toggle dark mode" id="theme-btn">
+            <i data-lucide="moon" class="moon-icon"></i>
+            <i data-lucide="sun" class="sun-icon"></i>
+          </button>
+        </div>
+      </nav>
+      
+      <button class="menu-btn" aria-label="Toggle navigation menu" id="mobile-menu-btn">
+        <span class="menu-btn-burger"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Page Header -->
+  <section class="section page-header-section animate-fade-in" style="padding-top: 10rem; padding-bottom: 4rem;">
+    <div class="container">
+      <div class="section-header" style="max-width: 800px; margin-bottom: 0;">
+        <span class="subtitle">Our Work</span>
+        <h1 style="margin-bottom: 2rem;">A collection of moments we've captured.</h1>
+        <p style="font-size: 1.25rem; line-height: 1.7;">
+          Browse our portfolio of weddings, portraits, and commercial shoots. Every image tells a unique story.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature 6b: Image Slider / Featured Case Studies Carousel -->
+  <section class="section slider-section" style="border-top: 1px solid var(--border); border-bottom: 1px solid var(--border);">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Spotlight</span>
+        <h2>Featured Collections</h2>
+      </div>
+
+      <div class="slider-wrapper">
+        <div class="slider-container">
+          <!-- Slide 1 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="assets/images/wedding.jpg" alt="Tactile skincare product campaign photography">
+            </div>
+            <div class="slide-content">
+              <span class="slide-subtitle">Wedding Photography</span>
+              <h3>Beautiful Wedding Day</h3>
+              <p>Capturing the love and joy of a special wedding celebration with natural, candid moments.</p>
+              <div>
+                <a href="contact.html" class="btn btn-secondary" style="padding: 0.75rem 1.75rem; font-size: 0.85rem;" id="slide-btn-1">Inquire Shoot</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="assets/images/family.jpg" alt="Fine art tech hardware studio portraiture">
+            </div>
+            <div class="slide-content">
+              <span class="slide-subtitle">Portrait Session</span>
+              <h3>Family Portraits</h3>
+              <p>Beautiful family portraits captured in a natural outdoor setting with warm, authentic moments.</p>
+              <div>
+                <a href="contact.html" class="btn btn-secondary" style="padding: 0.75rem 1.75rem; font-size: 0.85rem;" id="slide-btn-2">Inquire Shoot</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="slide">
+            <div class="slide-img-wrap">
+              <img src="assets/images/Special .jpg" alt="Interior concrete villa layout photography">
+            </div>
+            <div class="slide-content">
+              <span class="slide-subtitle">Event Coverage</span>
+              <h3>Special Celebration</h3>
+              <p>Documenting a memorable event with candid shots and beautiful details.</p>
+              <div>
+                <a href="contact.html" class="btn btn-secondary" style="padding: 0.75rem 1.75rem; font-size: 0.85rem;" id="slide-btn-3">Inquire Shoot</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Slider Controls -->
+        <div class="slider-controls">
+          <button class="slider-btn prev" aria-label="Previous slide"><i data-lucide="chevron-left"></i></button>
+          <button class="slider-btn next" aria-label="Next slide"><i data-lucide="chevron-right"></i></button>
+        </div>
+
+        <!-- Slider Dots -->
+        <div class="slider-dots"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Feature 6a: Categorized Filtering & Project Grid -->
+  <section class="section portfolio-grid-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="subtitle">Complete Index</span>
+        <h2>Explore Portfolios</h2>
+      </div>
+
+      <!-- Filters -->
+      <div class="portfolio-filters">
+        <button class="filter-btn active" data-filter="all" id="filter-all">All Work</button>
+        <button class="filter-btn" data-filter="editorial" id="filter-editorial">Weddings</button>
+        <button class="filter-btn" data-filter="architecture" id="filter-architecture">Portraits</button>
+        <button class="filter-btn" data-filter="landscape" id="filter-landscape">Commercial</button>
+      </div>
+
+      <!-- Grid -->
+      <div class="portfolio-grid">
+        <!-- Item 1 -->
+        <div class="portfolio-item" data-category="editorial">
+          <div class="portfolio-img-wrap">
+            <img src="assets/images/wedding 2.jpg" alt="Onyx skincare glass campaign shoot">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-cat">Wedding</span>
+            <h3>Wedding Photography</h3>
+            <p>Beautiful wedding moments captured with a natural, editorial style.</p>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="portfolio-item" data-category="architecture">
+          <div class="portfolio-img-wrap">
+            <img src="assets/images/family.jpg" alt="Minimalist tech screen hardware photography">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-cat">Portrait</span>
+            <h3>Family Portrait</h3>
+            <p>Authentic family portraits captured in natural outdoor light.</p>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="portfolio-item" data-category="landscape">
+          <div class="portfolio-img-wrap">
+            <img src="assets/images/special 2.jpg" alt="E-7 Villa concrete architecture interior">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-cat">Event</span>
+            <h3>Special Event</h3>
+            <p>Capturing the atmosphere and key moments of a special occasion.</p>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="portfolio-item" data-category="landscape">
+          <div class="portfolio-img-wrap">
+            <img src="assets/images/product..jpg" alt="Macro detail stationery gold foil card photography">
+          </div>
+          <div class="portfolio-info">
+            <span class="portfolio-cat">Commercial</span>
+            <h3>Product Photography</h3>
+            <p>Professional product images for business branding and marketing.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Scroll to Top Button -->
+  <button class="scroll-top-btn" aria-label="Scroll to top" id="scroll-top-button">
+    <i data-lucide="chevron-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-layout">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            EMAN<span class="logo-dot"></span>
+          </a>
+          <p>Professional online photography booking for weddings, portraits, and commercial shoots across Pakistan.</p>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="about.html">Our Story</a>
+            <a href="portfolio.html">Selected Work</a>
+            <a href="services.html">Expertise</a>
+            <a href="contact.html">Careers</a>
+          </div>
+        </div>
+        
+        <div class="footer-column">
+          <h4>Connect</h4>
+          <div class="footer-links">
+            <a href="contact.html">Inquiries</a>
+            <a href="https://www.instagram.com/shotsbyeman_/" target="_blank" rel="noopener">Instagram</a>
+            <a href="https://www.linkedin.com/in/eman-tahir-abbasi-1a654a308" target="_blank" rel="noopener">LinkedIn</a>
+            <a href="https://x.com/AbbasiAeman" target="_blank" rel="noopener">Twitter</a>
+          </div>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4>Newsletter</h4>
+          <p>Subscribe to our quarterly journal on minimalist visual thoughts.</p>
+          <form class="newsletter-form" action="#" onsubmit="event.preventDefault(); alert('Thank you for subscribing!'); this.reset();">
+            <input type="email" placeholder="Your email address" required aria-label="Email address">
+            <button type="submit" aria-label="Subscribe button">
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Eman Photography. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="https://www.instagram.com/shotsbyeman_/" target="_blank" rel="noopener" aria-label="Instagram">
+            <i data-lucide="instagram"></i>
+          </a>
+          <a href="https://www.linkedin.com/in/eman-tahir-abbasi-1a654a308" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <i data-lucide="linkedin"></i>
+          </a>
+          <a href="https://x.com/AbbasiAeman" target="_blank" rel="noopener" aria-label="Twitter">
+            <i data-lucide="twitter"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
